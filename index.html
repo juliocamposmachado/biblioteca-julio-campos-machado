@@ -72,18 +72,19 @@ Like Look Solutions — Soluções e Consultoria de TI, desde 1994<br>
 </footer>
 <script>
 let OBRAS=[], catSel='Todas';
-const CATS=['Todas','Juliette Psicose — Livros','Rosacruz & Cósmico','Jurídico & Cidadania','Músicas','Vídeos, Filmes & Jogos','Textos & Ensaios','Capas & Artes','Blog (2012–2015)'];
-const DESC={'Juliette Psicose — Livros':'A série principal: 190 livros da Juliette Psicose, na ordem de escrita do Box.','Rosacruz & Cósmico':'O eixo Rosacruz e cósmico: o Ensaio Rosacruz, o Único, a evolução, o tempo e a alma.','Jurídico & Cidadania':'Ensaios jurídicos, cidadania e o Projeto de Lei Nº 13.999/2024.','Músicas':'As músicas da obra Juliette Psicose e do autor.','Vídeos, Filmes & Jogos':'Filmes, clipes, vídeos e jogos da obra.','Textos & Ensaios':'Textos, ensaios e escritos avulsos.','Capas & Artes':'Capas e artes das obras.','Blog (2012–2015)':'Posts recuperados do blog original do autor (2012–2015).'};
+const CATS=['Todas','Juliette Psicose — Livros','Rosacruz & Cósmico','Católico & Espiritual','Jurídico & Cidadania','Estudos Médicos & Saúde','Músicas','Vídeos, Filmes & Jogos','Textos & Ensaios','Capas & Artes','Blog (2012–2015)'];
+const DESC={'Juliette Psicose — Livros':'A série principal: 190 livros da Juliette Psicose, na ordem de escrita do Box.','Rosacruz & Cósmico':'O eixo Rosacruz e cósmico: o Ensaio Rosacruz, o Único, a evolução, o tempo e a alma.','Jurídico & Cidadania':'Ensaios jurídicos, cidadania e o Projeto de Lei Nº 13.999/2024.','Músicas':'As músicas da obra Juliette Psicose e do autor.','Vídeos, Filmes & Jogos':'Filmes, clipes, vídeos e jogos da obra.','Textos & Ensaios':'Textos, ensaios e escritos avulsos.','Capas & Artes':'Capas e artes das obras.','Blog (2012–2015)':'Posts recuperados do blog original do autor (2012–2015).','Católico & Espiritual':'Ensaios católicos e espirituais — incluindo a Série Deus Descrucificado, livro a livro da Bíblia.','Estudos Médicos & Saúde':'Estudos do autor sobre corpo, clínica, DNA e saúde.'};
 function esc(s){return (s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function fmtData(d){if(!d)return '';const p=d.split('-');return p.length>=3?`${p[2]}/${p[1]}/${p[0]}`:(p.length===2?`${p[1]}/${p[0]}`:d)}
 function tagCls(c){return c.startsWith('Rosacruz')?'rosa':c.startsWith('Jurídico')?'jur':c.startsWith('Juliette')?'livro':''}
 function card(o){
   const btns=[];
-  if(o.link)btns.push(`<a class="btn read" href="${esc(o.link)}" target="_blank" rel="noopener">Ler / Ver${o.fonte?` · ${esc(o.fonte)}`:''}</a>`);
-  if(o.texto_completo)btns.push(`<a class="btn full" href="${esc(o.texto_completo)}">Texto completo</a>`);
+  if(o.texto_completo)btns.push(`<a class="btn read" href="${esc(o.texto_completo)}">Ler aqui — texto integral</a>`);
+  if(o.link&&o.colecao!=='Obras Planejadas')btns.push(`<a class="btn full" href="${esc(o.link)}" target="_blank" rel="noopener">${o.texto_completo?'Original':'Ler / Ver'}${o.fonte?` · ${esc(o.fonte)}`:''}</a>`);
+  if(o.planejada)btns.push(`<a class="btn full" href="${esc(o.link)}">Ver a Grade Curricular</a>`);
   if(!btns.length)btns.push('<span class="nolink">Link em recuperação — obra catalogada, endereço original sendo localizado.</span>');
   return `<article class="card${o.destaque?' feat':''}">
-  <div class="num">${o.colecao==='Box Juliette Psicose'?`Obra nº ${o.numero} do Box`:esc(o.colecao)}${o.destaque?' · ★ destaque':''}</div>
+  <div class="num">${o.colecao==='Box Juliette Psicose'?`Obra nº ${o.numero} do Box`:esc(o.colecao)}${o.subcolecao?' · '+esc(o.subcolecao):''}${o.destaque?' · ★ destaque':''}</div>
   <h3>${esc(o.titulo)}</h3>
   ${o.sub?`<div class="subt">${esc(o.sub)}</div>`:''}
   <div class="meta"><span>${fmtData(o.data)}</span><span>· ${esc(o.tipo||'')}</span></div>
@@ -108,6 +109,14 @@ function render(){
       const uniq=[...new Map(items.map(o=>[o.id,o])).values()];
       if(!uniq.length)continue;
       html+=`<h2 class="sec">${c} <span style="font-size:15px;color:var(--mut)">(${uniq.length})</span></h2><p class="secdesc">${DESC[c]||''}</p><div class="grid">${uniq.map(card).join('')}</div>`;
+      if(c==='Católico & Espiritual'){
+        const dd=uniq.filter(o=>o.subcolecao==='Série Deus Descrucificado').sort((a,b)=>(a.data||'').localeCompare(b.data||''));
+        if(dd.length)html+=`<h2 class="sec">Série Deus Descrucificado <span style="font-size:15px;color:var(--mut)">(${dd.length} livros bíblicos)</span></h2><p class="secdesc">A Bíblia relida pelo Deus Descrucificado: cada livro, um ensaio — de Números a Ezequiel, em ordem.</p><div class="grid">${dd.map(card).join('')}</div>`;
+      }
+      if(c==='Jurídico & Cidadania'){
+        const pl=OBRAS.filter(o=>o.planejada);
+        if(pl.length)html+=`<h2 class="sec">Obras planejadas — Grade Curricular <span style="font-size:15px;color:var(--mut)">(${pl.length})</span></h2><p class="secdesc">As próximas obras estruturadas como uma graduação em Direito (3.600–4.000h em 5 ciclos), segundo a Grade Curricular do autor.</p><div class="grid">${pl.map(card).join('')}</div>`;
+      }
     }
   }else{
     html=`<div class="grid">${list.map(card).join('')}</div>`;
@@ -126,7 +135,8 @@ fetch('obras.json').then(r=>r.json()).then(d=>{
     <div class="stat"><b>${d.filter(o=>o.tipo==='livro').length}</b><span>livros Juliette</span></div>
     <div class="stat"><b>${d.filter(o=>o.cats.includes('Rosacruz & Cósmico')).length}</b><span>Rosacruz & cósmico</span></div>
     <div class="stat"><b>${d.filter(o=>o.cats.includes('Jurídico & Cidadania')).length}</b><span>jurídico & cidadania</span></div>
-    <div class="stat"><b>${comLink}</b><span>com link de leitura</span></div>`;
+    <div class="stat"><b>${comLink}</b><span>com link de leitura</span></div>
+    <div class="stat"><b>${d.filter(o=>o.texto_completo).length}</b><span>textos integrais aqui</span></div>`;
   ['q','tipo','ordem'].forEach(id=>document.getElementById(id).addEventListener('input',render));
   render();
 });

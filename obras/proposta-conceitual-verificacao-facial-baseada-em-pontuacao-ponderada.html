@@ -1,0 +1,102 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Proposta conceitual: verificação facial baseada em pontuação ponderada @[100093688368926:2048:iProov] — Biblioteca de Julio Cesar Campos Machado</title>
+<style>body{background:#0d0a12;color:#e8e2f2;font-family:Georgia,serif;margin:0}main{max-width:760px;margin:0 auto;padding:32px 20px 60px;line-height:1.75;font-size:18px}a{color:#e9c46a}h1{font-size:28px;color:#f4e9ff;line-height:1.3}p{margin:0 0 14px}.top{font-size:14px;color:#b9a8d9}.nav{display:flex;justify-content:space-between;gap:12px;margin:26px 0;font-size:15px}</style></head>
+<body><main><p class="top"><a href="../index.html">← Biblioteca Pública de Julio Cesar Campos Machado</a></p>
+<h1>Proposta conceitual: verificação facial baseada em pontuação ponderada @[100093688368926:2048:iProov]</h1>
+<p class="top">2026-01-28 · Textos &amp; Ensaios · Texto integral extraído do Facebook do autor · <a href="https://facebook.com/100002240887917/posts/pfbid0WMi8GM4NYToskZEEKZq6DUCZnB9ZeNuZjWFAsU1T2mZs1yZ4Qkb7W7o717C6kaPMl/" target="_blank" rel="noopener">Original no Facebook</a></p>
+<p>Proposta conceitual: verificação facial baseada em pontuação ponderada iProov</p>
+<p>🎯 Princípio central</p>
+<p>Identidade ≠ aparência momentânea</p>
+<p>A identidade facial deve ser inferida principalmente por características estruturais estáveis, enquanto elementos variáveis devem reduzir confiança, nunca zerá-la.</p>
+<p>🔢 Modelo simples de pontuação (100 pontos)
+1️⃣ Características estruturais — 70 pontos</p>
+<p>São difíceis de mudar e definem a pessoa:</p>
+<p>Geometria geral do rosto</p>
+<p>Distância entre os olhos</p>
+<p>Relação nariz–boca</p>
+<p>Proporções faciais</p>
+<p>Essas partes carregam a identidade.</p>
+<p>2️⃣ Características variáveis — 30 pontos</p>
+<p>Mudam com o tempo e não definem quem a pessoa é:</p>
+<p>Óculos</p>
+<p>Barba / bigode</p>
+<p>Cabelo</p>
+<p>Expressão facial</p>
+<p>Iluminação / enquadramento</p>
+<p>Essas partes não deveriam derrubar a identidade.</p>
+<p>🧠 Lógica raiz (em linguagem humana)</p>
+<p>Rosto é a pessoa</p>
+<p>Óculos são acessório</p>
+<p>Barba é acessório</p>
+<p>Acessório não redefine identidade</p>
+<p>A decisão deve ser por porcentagem, não por exclusão binária</p>
+<p>🟢 Exemplo didático — estilo JavaScript</p>
+<p>(não é código real de produção, é modelo conceitual)</p>
+<p>let score = 0;</p>
+<p>// Estrutura principal do rosto (peso maior)
+score += compararFormatoRosto();     // 0–30
+score += compararDistanciaOlhos();   // 0–20
+score += compararNarizEBoca();       // 0–20</p>
+<p>// Elementos variáveis (peso menor)
+if (detectaOculos()) {
+  score += compararRegiaoSemOculos(); // 0–10
+  console.log(&quot;Usuário usa óculos&quot;);
+} else {
+  score += compararOlhosCompletos();  // 0–10
+}</p>
+<p>if (detectaBarba()) {
+  score += compararParteSuperior();   // 0–10
+  console.log(&quot;Usuário usa barba&quot;);
+} else {
+  score += compararRostoCompleto();   // 0–10
+}</p>
+<p>// Decisão
+if (score &gt;= 51) {
+  liberarConta();
+} else {
+  solicitarRevisaoHumana();
+}</p>
+<p>🟢 Mesma ideia — estilo Python (mais limpo)
+score = 0</p>
+<p># Características estruturais
+score += formato_rosto()      # até 30
+score += distancia_olhos()    # até 20
+score += nariz_boca()         # até 20</p>
+<p># Características variáveis
+if usa_oculos():
+    score += area_sem_oculos()  # até 10
+    print(&quot;Usuário usa óculos&quot;)
+else:
+    score += olhos_completos()  # até 10</p>
+<p>if tem_barba():
+    score += parte_superior()   # até 10
+    print(&quot;Usuário usa barba&quot;)
+else:
+    score += rosto_completo()   # até 10</p>
+<p>if score &gt;= 51:
+    liberar_conta()
+else:
+    revisao_humana()</p>
+<p>🔥 Diagnóstico do problema (em uma frase clara)</p>
+<p>O sistema trata acessório como identidade.</p>
+<p>Esse é o bug filosófico, não apenas técnico.</p>
+<p>🧱 Frase-chave para engenheiros</p>
+<p>“Óculos não mudam quem a pessoa é, apenas o pixel que o modelo enxerga.”</p>
+<p>Qualquer dev de visão computacional entende isso na hora.</p>
+<p>🌍 Por que isso importa em escala global</p>
+<p>Plataformas como Facebook operam em bilhões de rostos</p>
+<p>Falsos positivos em pequena porcentagem = milhões de pessoas afetadas</p>
+<p>Muitos usuários:</p>
+<p>têm uma única conta</p>
+<p>dependem dela para trabalhar</p>
+<p>não têm canal alternativo para recorrer</p>
+<p>👉 Um sistema global precisa ser robusto à variação humana, não sensível a ela.</p>
+<p>Tom final (importante)</p>
+<p>Essa proposta:</p>
+<p>❌ não tenta burlar sistemas</p>
+<p>❌ não questiona segurança</p>
+<p>✅ sugere ajuste de peso e tolerância</p>
+<p>✅ melhora experiência sem reduzir proteção</p>
+<div class="nav"><span><a href="ola-100093688368926-2048-iproov.html">← Anterior</a></span><span><a href="minha-conta-pessoal-e-profissional-esta-bloqueada-novamente.html">Próxima →</a></span></div>
+<hr><p class="top">Site criado por <b>Julio Cesar Campos Machado</b> · Like Look Solutions — Soluções e Consultoria de TI, desde 1994<br>
+<a href="mailto:juliocamposmachado@gmail.com">juliocamposmachado@gmail.com</a> · <a href="https://www.linkedin.com/in/juliocamposmachado">LinkedIn</a> · <a href="https://wa.me/5511970603441">WhatsApp +55 11 97060-3441</a></p></main></body></html>

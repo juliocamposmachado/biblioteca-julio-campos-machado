@@ -1,0 +1,126 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Instalar programas: Linux vs Windows (versão DEV) — Biblioteca de Julio Cesar Campos Machado</title>
+<style>body{background:#0d0a12;color:#e8e2f2;font-family:Georgia,serif;margin:0}main{max-width:760px;margin:0 auto;padding:32px 20px 60px;line-height:1.75;font-size:18px}a{color:#e9c46a}h1{font-size:28px;color:#f4e9ff;line-height:1.3}p{margin:0 0 14px}.top{font-size:14px;color:#b9a8d9}.nav{display:flex;justify-content:space-between;gap:12px;margin:26px 0;font-size:15px}</style></head>
+<body><main><p class="top"><a href="../index.html">← Biblioteca Pública de Julio Cesar Campos Machado</a></p>
+<h1>Instalar programas: Linux vs Windows (versão DEV)</h1>
+<p class="top">2026-02-08 · Católico &amp; Espiritual · Texto integral extraído do Facebook do autor · <a href="https://facebook.com/100002240887917/posts/pfbid08gGJeq3KJ63zLopUwNji5YS4DBWRXpnqyrop3UgihHPgoympWxcdHfmXkhzrH9x9l/" target="_blank" rel="noopener">Original no Facebook</a></p>
+<p>📦 Instalar programas: Linux vs Windows (versão DEV)
+🐧 No Linux (Zorin OS)</p>
+<p>Você acorda confiante. Café na mão ☕
+Abre o terminal. O terminal te respeita.</p>
+<p>Você pensa:</p>
+<p>“Quero instalar o básico pra trabalhar.”</p>
+<p>O Linux responde:</p>
+<p>“Diga apenas o que deseja, jovem padawan.”</p>
+<p>sudo apt update
+sudo apt install git curl wget build-essential vim -y</p>
+<p>Pronto.
+Quatro programas instalados.
+Sem pop-up.
+Sem “Avançar &gt; Avançar &gt; Aceitar termos &gt; Avançar”.
+Sem barra de busca sequestrada.</p>
+<p>Quer Python?</p>
+<p>sudo apt install python3 python3-pip -y</p>
+<p>Quer Node?</p>
+<p>curl -fsSL https://deb.nodesource.com/setup_lts.x | sudo -E bash -
+sudo apt install nodejs -y</p>
+<p>Quer Docker?</p>
+<p>sudo apt install docker.io docker-compose -y
+sudo usermod -aG docker $USER</p>
+<p>Quer VS Code?</p>
+<p>sudo apt install code -y</p>
+<p>Você fecha o terminal.
+O sistema está pronto.
+Você trabalha.</p>
+<p>O Linux sussurra:</p>
+<p>“Tudo é um pacote. Tudo é controlável. Tudo é scriptável.”</p>
+<p>🪟 No Windows</p>
+<p>Você acorda otimista.
+Abre o navegador.</p>
+<p>Você pensa:</p>
+<p>“Vou instalar só o básico.”</p>
+<p>Primeiro passo:
+🔍 Google: “baixar git”</p>
+<p>Você clica no primeiro link.
+Não era o oficial.</p>
+<p>🔙 Volta.
+Clica no segundo link.
+Era um site com DOWNLOAD AGORA piscando.</p>
+<p>🔙 Volta.
+Finalmente acha o site oficial.</p>
+<p>Baixa:
+Git-2.43.0-64-bit.exe</p>
+<p>Abre o instalador.</p>
+<p>Tela 1:</p>
+<p>Next</p>
+<p>Tela 2:</p>
+<p>Accept License (ninguém lê)</p>
+<p>Tela 3:</p>
+<p>Choose Editor
+(“Por que isso é uma decisão existencial?”)</p>
+<p>Tela 4:</p>
+<p>PATH:
+☐ Git Bash
+☐ CMD
+☐ PowerShell
+☐ Todos
+☐ Nenhum
+☐ Talvez</p>
+<p>Tela 5:</p>
+<p>Line endings:
+CRLF? LF?
+(você sente o trauma do cross-platform)</p>
+<p>Tela 6:</p>
+<p>Avançar</p>
+<p>Tela 7:</p>
+<p>Avançar</p>
+<p>Tela 8:</p>
+<p>Deseja instalar o Bing Toolbar?
+☑ (marcado por padrão, claro)</p>
+<p>Você desmarca.
+Instala.</p>
+<p>Reinicia?
+Talvez.</p>
+<p>Agora o Python.</p>
+<p>🔍 Google: “baixar python”</p>
+<p>Baixa o instalador.
+Abre.</p>
+<p>☐ Add Python to PATH
+(você esquece de marcar)</p>
+<p>Instala.</p>
+<p>Abre o terminal:</p>
+<p>python</p>
+<p>Resposta:</p>
+<p>&#x27;python&#x27; não é reconhecido como um comando interno ou externo</p>
+<p>Você respira fundo.
+Vai em Variáveis de Ambiente.
+Clica errado.
+Fecha tudo.
+Abre de novo.</p>
+<p>Agora o Node.</p>
+<p>Mesmo ritual.
+Mesmo sofrimento.</p>
+<p>No final, você tem:</p>
+<p>6 instaladores .exe</p>
+<p>2 reinicializações</p>
+<p>1 toolbar removida</p>
+<p>3 traumas</p>
+<p>1 pasta “Downloads” que virou um lixão arqueológico</p>
+<p>O Windows diz:</p>
+<p>“Funciona, mas você merece sofrer um pouco.”</p>
+<p>🧠 Conclusão DEV</p>
+<p>No Linux, você declara intenções</p>
+<p>No Windows, você negocia com instaladores</p>
+<p>No Linux:</p>
+<p>sudo apt install tudo-que-eu-preciso -y</p>
+<p>No Windows:</p>
+<p>“Vamos ver se esse site é confiável…
+Não, esse também não…
+Ok, agora funcionou, MAS POR QUÊ?”</p>
+<p>🏁 Moral da piada</p>
+<p>Linux te trata como um engenheiro.
+Windows te trata como um usuário final que “talvez saiba o que está fazendo”.</p>
+<p>E o DEV só queria codar. 😅🐧💻</p>
+<div class="nav"><span><a href="absinto-a-fada-verde-e-o-ritual-da-alquimia.html">← Anterior</a></span><span><a href="a-igreja-deve-abandonar-roma.html">Próxima →</a></span></div>
+<hr><p class="top">Site criado por <b>Julio Cesar Campos Machado</b> · Like Look Solutions — Soluções e Consultoria de TI, desde 1994<br>
+<a href="mailto:juliocamposmachado@gmail.com">juliocamposmachado@gmail.com</a> · <a href="https://www.linkedin.com/in/juliocamposmachado">LinkedIn</a> · <a href="https://wa.me/5511970603441">WhatsApp +55 11 97060-3441</a></p></main></body></html>
