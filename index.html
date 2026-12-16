@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Biblioteca Pública de Julio Cesar Campos Machado — Todas as Obras</title>
+<meta name="description" content="Biblioteca pública completa de Julio Cesar Campos Machado: Juliette Psicose, ensaios Rosacruz e cósmicos, Biblioteca Jurídica, PL 13.999/2024, músicas, vídeos e blog. Leitura gratuita.">
+<style>
+:root{--bg:#0d0a12;--bg2:#171022;--card:#1d1430;--line:#3a2a55;--txt:#efe9fb;--mut:#b9a8d9;--gold:#e9c46a;--rose:#e56399;--vio:#9d7bff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(1200px 500px at 50% -100px,#2a1848 0,var(--bg) 60%);color:var(--txt);font-family:Georgia,'Times New Roman',serif}
+header{text-align:center;padding:54px 20px 10px}
+h1{font-size:clamp(28px,5vw,46px);margin:0 0 6px;color:#fff;letter-spacing:.5px}
+h1 .gold{color:var(--gold)}
+.sub{color:var(--mut);max-width:760px;margin:8px auto 0;font-size:17px;line-height:1.6}
+.stats{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:22px auto 6px;max-width:900px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 16px;text-align:center}
+.stat b{font-size:22px;color:var(--gold);display:block}.stat span{font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:1px}
+.controls{position:sticky;top:0;background:rgba(13,10,18,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:14px 16px;z-index:5}
+.controls .row{max-width:1100px;margin:0 auto;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+input[type=search]{flex:1 1 260px;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:var(--txt);font-size:16px}
+select{padding:11px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:var(--txt);font-size:15px}
+.chips{max-width:1100px;margin:10px auto 0;display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:var(--bg2);color:var(--mut);border-radius:999px;padding:7px 14px;cursor:pointer;font-size:14px}
+.chip.on{background:var(--gold);color:#241a05;border-color:var(--gold);font-weight:bold}
+main{max-width:1100px;margin:0 auto;padding:22px 16px 40px}
+h2.sec{color:var(--gold);font-size:24px;margin:34px 0 4px;border-bottom:1px solid var(--line);padding-bottom:8px}
+p.secdesc{color:var(--mut);margin:4px 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+.card{background:linear-gradient(160deg,var(--card),var(--bg2));border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.card:hover{border-color:var(--vio)}
+.num{font-size:12px;color:var(--vio);letter-spacing:1px;text-transform:uppercase}
+.card h3{margin:0;font-size:19px;line-height:1.3;color:#fff}
+.subt{color:var(--mut);font-size:14px;font-style:italic}
+.meta{font-size:13px;color:var(--mut);display:flex;gap:8px;flex-wrap:wrap}
+.tag{border:1px solid var(--line);border-radius:999px;padding:2px 9px;font-size:12px;color:var(--mut)}
+.tag.rosa{border-color:var(--rose);color:#f2a9c6}.tag.jur{border-color:#7fb3d5;color:#a9d3ee}.tag.livro{border-color:var(--gold);color:var(--gold)}
+.btns{margin-top:auto;display:flex;gap:8px;flex-wrap:wrap;padding-top:6px}
+.btn{display:inline-block;padding:9px 14px;border-radius:9px;text-decoration:none;font-size:14px;font-weight:bold}
+.btn.read{background:var(--gold);color:#241a05}.btn.full{background:transparent;border:1px solid var(--gold);color:var(--gold)}
+.nolink{font-size:13px;color:#8d7fb3;font-style:italic}
+.count{color:var(--mut);font-size:14px;margin:14px 0 0}
+footer{border-top:1px solid var(--line);padding:30px 20px 40px;text-align:center;color:var(--mut);font-size:15px;line-height:1.9}
+footer a{color:var(--gold);text-decoration:none}
+.feat{border-color:var(--gold)!important;box-shadow:0 0 0 1px var(--gold) inset}
+</style>
+</head>
+<body>
+<header>
+<h1>Biblioteca Pública de <span class="gold">Julio Cesar Campos Machado</span></h1>
+<p class="sub">Tudo o que o autor escreveu e vem escrevendo, num só lugar: a obra <b>Juliette Psicose</b>, os ensaios <b>Rosacruz e cósmicos</b>, a <b>Biblioteca Jurídica</b> e o <b>PL 13.999/2024</b>, músicas, vídeos e o blog recuperado. Leitura gratuita — toque em <b>Ler / Ver</b>.</p>
+<div class="stats" id="stats"></div>
+</header>
+<div class="controls">
+<div class="row">
+<input type="search" id="q" placeholder="Buscar por título… (ex.: Encontre-me, Rosacruz, Morte)">
+<select id="tipo"><option value="">Todos os tipos</option></select>
+<select id="ordem"><option value="numero">Ordem: número</option><option value="data-desc">Mais recentes</option><option value="data-asc">Mais antigas</option><option value="titulo">Título A–Z</option></select>
+</div>
+<div class="chips" id="chips"></div>
+</div>
+<main>
+<p class="count" id="count"></p>
+<div id="lista"></div>
+</main>
+<footer>
+Site criado por <b>Julio Cesar Campos Machado</b><br>
+Like Look Solutions — Soluções e Consultoria de TI, desde 1994<br>
+<a href="mailto:juliocamposmachado@gmail.com">juliocamposmachado@gmail.com</a> ·
+<a href="https://www.linkedin.com/in/juliocamposmachado" target="_blank" rel="noopener">LinkedIn</a> ·
+<a href="https://wa.me/5511970603441" target="_blank" rel="noopener">WhatsApp +55 11 97060-3441</a><br>
+<span style="font-size:13px">© Julio Cesar Campos Machado — todos os direitos reservados. Obras reunidas do Box Juliette Psicose, da Biblioteca Jurídica e do blog do autor.</span>
+</footer>
+<script>
+let OBRAS=[], catSel='Todas';
+const CATS=['Todas','Juliette Psicose — Livros','Rosacruz & Cósmico','Jurídico & Cidadania','Músicas','Vídeos, Filmes & Jogos','Textos & Ensaios','Capas & Artes','Blog (2012–2015)'];
+const DESC={'Juliette Psicose — Livros':'A série principal: 190 livros da Juliette Psicose, na ordem de escrita do Box.','Rosacruz & Cósmico':'O eixo Rosacruz e cósmico: o Ensaio Rosacruz, o Único, a evolução, o tempo e a alma.','Jurídico & Cidadania':'Ensaios jurídicos, cidadania e o Projeto de Lei Nº 13.999/2024.','Músicas':'As músicas da obra Juliette Psicose e do autor.','Vídeos, Filmes & Jogos':'Filmes, clipes, vídeos e jogos da obra.','Textos & Ensaios':'Textos, ensaios e escritos avulsos.','Capas & Artes':'Capas e artes das obras.','Blog (2012–2015)':'Posts recuperados do blog original do autor (2012–2015).'};
+function esc(s){return (s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function fmtData(d){if(!d)return '';const p=d.split('-');return p.length>=3?`${p[2]}/${p[1]}/${p[0]}`:(p.length===2?`${p[1]}/${p[0]}`:d)}
+function tagCls(c){return c.startsWith('Rosacruz')?'rosa':c.startsWith('Jurídico')?'jur':c.startsWith('Juliette')?'livro':''}
+function card(o){
+  const btns=[];
+  if(o.link)btns.push(`<a class="btn read" href="${esc(o.link)}" target="_blank" rel="noopener">Ler / Ver${o.fonte?` · ${esc(o.fonte)}`:''}</a>`);
+  if(o.texto_completo)btns.push(`<a class="btn full" href="${esc(o.texto_completo)}">Texto completo</a>`);
+  if(!btns.length)btns.push('<span class="nolink">Link em recuperação — obra catalogada, endereço original sendo localizado.</span>');
+  return `<article class="card${o.destaque?' feat':''}">
+  <div class="num">${o.colecao==='Box Juliette Psicose'?`Obra nº ${o.numero} do Box`:esc(o.colecao)}${o.destaque?' · ★ destaque':''}</div>
+  <h3>${esc(o.titulo)}</h3>
+  ${o.sub?`<div class="subt">${esc(o.sub)}</div>`:''}
+  <div class="meta"><span>${fmtData(o.data)}</span><span>· ${esc(o.tipo||'')}</span></div>
+  <div class="meta">${o.cats.map(c=>`<span class="tag ${tagCls(c)}">${esc(c)}</span>`).join('')}</div>
+  <div class="btns">${btns.join('')}</div></article>`;
+}
+function render(){
+  const q=document.getElementById('q').value.toLowerCase();
+  const tipo=document.getElementById('tipo').value;
+  const ordem=document.getElementById('ordem').value;
+  let list=OBRAS.filter(o=>(catSel==='Todas'||o.cats.includes(catSel))&&(!tipo||o.tipo===tipo)&&(!q||(o.titulo+' '+(o.sub||'')).toLowerCase().includes(q)));
+  const byNum=(a,b)=>(a.colecao===b.colecao?a.numero-b.numero:a.colecao<b.colecao?-1:1);
+  if(ordem==='numero')list.sort(byNum);
+  else if(ordem==='data-desc')list.sort((a,b)=>(b.data||'').localeCompare(a.data||'')||byNum(a,b));
+  else if(ordem==='data-asc')list.sort((a,b)=>(a.data||'9999').localeCompare(b.data||'9999')||byNum(a,b));
+  else list.sort((a,b)=>a.titulo.localeCompare(b.titulo,'pt-BR'));
+  document.getElementById('count').textContent=`${list.length} obra(s) encontrada(s) de ${OBRAS.length} catalogadas.`;
+  let html='';
+  if(catSel==='Todas'&&!q&&!tipo){
+    for(const c of CATS.slice(1)){
+      const items=list.filter(o=>o.cats[0]===c||(c==='Rosacruz & Cósmico'&&o.cats.includes(c)&&o.cats[0]!=='Rosacruz & Cósmico'));
+      const uniq=[...new Map(items.map(o=>[o.id,o])).values()];
+      if(!uniq.length)continue;
+      html+=`<h2 class="sec">${c} <span style="font-size:15px;color:var(--mut)">(${uniq.length})</span></h2><p class="secdesc">${DESC[c]||''}</p><div class="grid">${uniq.map(card).join('')}</div>`;
+    }
+  }else{
+    html=`<div class="grid">${list.map(card).join('')}</div>`;
+  }
+  document.getElementById('lista').innerHTML=html||'<p>Nenhuma obra encontrada para essa busca.</p>';
+}
+fetch('obras.json').then(r=>r.json()).then(d=>{
+  OBRAS=d;
+  const tipos=[...new Set(d.map(o=>o.tipo))].sort();
+  document.getElementById('tipo').innerHTML='<option value="">Todos os tipos</option>'+tipos.map(t=>`<option>${esc(t)}</option>`).join('');
+  document.getElementById('chips').innerHTML=CATS.map(c=>`<button class="chip${c==='Todas'?' on':''}" data-cat="${c}">${c}</button>`).join('');
+  document.querySelectorAll('.chip').forEach(ch=>ch.onclick=()=>{catSel=ch.dataset.cat;document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===ch));render();});
+  const comLink=d.filter(o=>o.link).length;
+  document.getElementById('stats').innerHTML=
+   `<div class="stat"><b>${d.length}</b><span>obras catalogadas</span></div>
+    <div class="stat"><b>${d.filter(o=>o.tipo==='livro').length}</b><span>livros Juliette</span></div>
+    <div class="stat"><b>${d.filter(o=>o.cats.includes('Rosacruz & Cósmico')).length}</b><span>Rosacruz & cósmico</span></div>
+    <div class="stat"><b>${d.filter(o=>o.cats.includes('Jurídico & Cidadania')).length}</b><span>jurídico & cidadania</span></div>
+    <div class="stat"><b>${comLink}</b><span>com link de leitura</span></div>`;
+  ['q','tipo','ordem'].forEach(id=>document.getElementById(id).addEventListener('input',render));
+  render();
+});
+</script>
+</body>
+</html>
