@@ -105,7 +105,7 @@ function render(){
   let html='';
   if(catSel==='Todas'&&!q&&!tipo){
     for(const c of CATS.slice(1)){
-      const items=list.filter(o=>o.cats[0]===c||(c==='Rosacruz & Cósmico'&&o.cats.includes(c)&&o.cats[0]!=='Rosacruz & Cósmico'));
+      const items=list.filter(o=>o.cats.includes(c));
       const uniq=[...new Map(items.map(o=>[o.id,o])).values()];
       if(!uniq.length)continue;
       html+=`<h2 class="sec">${c} <span style="font-size:15px;color:var(--mut)">(${uniq.length})</span></h2><p class="secdesc">${DESC[c]||''}</p><div class="grid">${uniq.map(card).join('')}</div>`;
