@@ -8,6 +8,7 @@
 ## 2026-12-17 (quinta)
 
 ### Noite (21:30–22:38)
+- **23:55 · Quadro a quadro na tela do Julio (pedido dele):** gravei a tela dele em tela cheia, analisei quadro a quadro. Sem vazamentos, balão limpo. Correções: passeia mais vezes e vira pro lado que anda. Regravado e conferido: atravessa a tela andando, acena, senta — limpo.
 - **23:38 · Sprites conferidos um a um (pedido do Julio):** vazamentos de frame vizinho removidos (mãozinha no piscar, pedaços no acenar-baixo/pular/dançar), branco entre as pernas limpo, balão sem sobreposição. Site aberto no desktop dele e conferido na tela: Musinho limpo animando, Mixxx ao vivo ao lado.
 - **23:24 · Cache do Musinho resolvido:** Julio viu o bonequinho antigo (cache do navegador). Avatar oficial com sprites (bebê andando, acenando e dançando) + rede-primeiro no site — avatar novo aparece na hora, sem limpar cache. Foto dele confirmou o Musinho novo na tela. **Shorts do Musinho:** publicação aguarda Julio atualizar a senha salva da conta do canal no cartão seguro (senhas salvas desatualizadas).
 - **23:14 · Julio pediu vida nova:** amou vídeos do YouTube nas vinhetas, pediu gerar o avatar do Musinho e mais vinhetas ("fique a vontade para dar vida"). **Muse criou:** avatar oficial do Musinho (DJ robô de fone amarelo, estúdio rock), 3 vídeos animados com voz dele (apresentação, Jukebox, programação) com crédito ao Julio, publicação como Shorts no @radiotatuapefm em andamento. **Botão "Instalar o player" NO AR:** instalador EXE publicado no site (download verificado 200, 73 MB) ao lado do botão do celular.
