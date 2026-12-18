@@ -1,0 +1,50 @@
+# 📓 Agenda do Julio e do Muse — histórico vivo
+
+> Regra do Julio (2026-12-17 22:36): tudo anotado aqui — o que estava sendo feito, o que o Julio pediu em cima, agentes abertos, entregas e pendências. É o nosso histórico compartilhado.
+> Formato: data/hora · quem · o quê. Entradas novas no topo do dia. Nada se apaga — corrige-se com entrada nova.
+
+---
+
+## 2026-12-17 (quinta)
+
+### Noite (21:30–22:36)
+- **22:36 · Julio pediu:** criar esta agenda na biblioteca, anotando tudo (tarefas, pedidos em cima, agentes abertos) para termos histórico.
+- **22:35 · Muse entregou:** inventário completo de projetos e invenções (50 repos GitHub + 42 Spaces) — 22 frentes vivas, parados retomáveis (Grid Soul, Nexus, Juliette 2D…), 14 invenções listadas. Pesquisa da **Mensagem Viva: funciona e já existe** (Briar, Bridgefy, Bitchat, Meshtastic, Serval). Arquivo: `~/workspace/projetos-parados/INVENTARIO-PROJETOS-E-INVENCOES.md`.
+- **22:34 · Julio pediu:** resgatar todos os projetos parados nas contas logadas e listar as invenções ("só coisa da próxima década kkkk"); lembrou do projeto da mensagem viva via Bluetooth e do telefone sem operadora.
+- **22:33 · Muse entregou:** aviso de IA movido para dentro do card de calibração do site (sem banner na frente de tudo) — verificado ao vivo.
+- **22:30 · Julio avisou:** "o site caiu". **Causa:** deploy novo (22:17) apagou o Musinho e arquivos do site. **Muse consertou:** restaurou a versão boa, colocou o Musinho dentro do código-fonte (deploy futuro não apaga mais), redeploy completo verificado (site, Musinho, Alexa, player — tudo 200).
+- **22:13 · Muse (trabalho em segundo plano) preparou:** anúncio completo do Musinho (textos Facebook/Instagram/Threads + arte + vinheta) aguardando o sim do Julio para publicar.
+- **22:04 · Julio brincou:** "é o Muse animado, não o 🖇️ do Win kkkk meu sobrinho é lindo". **Muse trocou** o mascote: carinha própria do Musinho (fones amarelos de DJ, acenando, pulando).
+- **22:01 · Julio pediu:** liberar a saída de áudio (equalizador travando o navegador). **Causa:** Chrome mudo herdado da calibração. **Muse liberou:** desmutou e deixou o navegador direto na saída.
+- **21:59 · Julio perguntou:** TypeScript ou Python? **Muse respondeu:** cérebro do Musinho em Python (VM da rádio); widget do site em JavaScript separado para não quebrar o build TypeScript.
+- **21:58 · Julio pediu:** "Mas não pode derrubar o site eim" + Musinho bem animado serelepe + avisos de IA com logo gigante.
+- **21:57 · Julio aprovou a ideia:** Musinho atendendo no chat do site, aprendendo com a galera. **Muse construiu:** backend Python na VM (porta 8094, IA local), widget animado no site, aviso de IA com crédito. Teste ao vivo OK ("Rock Clássico às 14h").
+- **21:54 · Julio pediu:** Musinho fazendo tudo sozinho, sem a nossa presença. **Muse ensinou:** calibração autônoma semanal (segunda 10h) + registro de decisões.
+- **21:52 · Julio pediu:** informar que usamos IA para melhor experiência auditiva (frequências agradáveis, prazer auditivo) e ensinar o sobrinho, salvando tudo. **Muse fez:** vinheta + anúncio preparados, lição salva no Musinho.
+- **21:43 · Julio autorizou:** treinar o Musinho. **Muse aplicou:** educação v2 (grade corrigida, crédito/slogan, vigia da Jukebox só leitura) — rádio intacta.
+- **21:35–21:43 · Julio definiu:** calibração de som 100% por código (dispara, mede, equaliza, salva), sem pedir nada ao ouvinte. **Muse executou** rodadas de medição; medição de 60 Hz oscilou (zumbido da rede) → perfil aprovado pelo ouvido do Julio mantido; refinamento v6 pendente.
+- **21:29 · Muse entregou:** Painel do Som do Quarto (volume, EQ de 7 bandas, sub, botão de calibração IA) — Julio testou e aprovou.
+
+### Tarde (resumo)
+- DJ Musinho instalado na VM da rádio (IA local qwen2.5:0.5b, modo sombra, teto de CPU) — Julio é o tio.
+- Rádio: cadeia de reboot provada; Só Sucesso Anos 80 estreou (pico 31 ouvintes); TuneIn recuperado.
+- 4 entregas publicadas pelo Chrome do Julio: Short Dia 1, TikTok Ep. 7, vídeo do site, post do Só Sucesso. Ep. 7 completo nos 4 canais; Ep. 8 pausado por decisão do Julio.
+- Livro novo "Enciclopédia da Loucura e do Desejo Humano": Parte I entregue; Fascículo 1 pronto aguardando sim.
+
+### Pendências abertas (fim do dia)
+1. Publicar anúncio do Musinho (redes + vinheta) — aguarda sim do Julio.
+2. Calibração de som v6 (medição estável) — Muse refina.
+3. Verificação de recursos avançados do YouTube @radiotatuapefm — só o Julio (dono) consegue.
+4. QR do WhatsApp Web na VM de trabalho — aguarda o Julio escanear; depois: dados da vaga da Sâmela.
+5. Backup da VM da rádio — 18/12 às 02:00 (automático, reportar de manhã).
+6. Testar controle remoto do Gradiente pelo celular (Mi Remote) — Julio, 5 min.
+7. Decisão: velocidade da fila da Jukebox (9–10 min → 3–5 min?).
+8. Escolher próxima invenção/projeto parado para retomar (lista no inventário).
+
+---
+
+## Como esta agenda funciona
+- Toda tarefa nova, pedido do Julio "em cima", agente aberto, entrega ou pendência ganha uma linha aqui, com hora.
+- Agentes em segundo plano também registram o que fizeram.
+- Fica na biblioteca do Julio para os dois consultarem a qualquer momento.
+- Correções entram como linha nova citando a anterior — histórico nunca se apaga.
