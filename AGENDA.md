@@ -5,6 +5,9 @@
 
 ---
 
+## 2026-12-18 (sexta)
+- **00:18 · Bolha-nave do Musinho (pedido do Julio):** chat removido do site; avatar oficial dentro de bolha translúcida flutuante, tipo navezinha. Animação de sprites suspensa até corrigir o avatar. Padronização de senhas: cartão da conta da rádio aguardando o Julio.
+
 ## 2026-12-17 (quinta)
 
 ### Noite (21:30–22:38)
