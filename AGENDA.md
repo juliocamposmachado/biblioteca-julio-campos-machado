@@ -8,6 +8,7 @@
 ## 2026-12-17 (quinta)
 
 ### Noite (21:30–22:38)
+- **22:39 · Julio escolheu:** Hitchcocks na grade/Jukebox. **Muse colocou:** 4 faixas do EP *Tales of Hitchcocks* (Vampire Dancing, Gang dos Lobos, Escaping Ghost Town, O Regresso) baixadas do Bandcamp oficial, etiquetadas, na pasta Rock Nacional, no banco do Mixxx e nos pools 14h/22h/10h; catálogo da Jukebox reexportado — Hitchcocks pedível a R$ 1 (Rock), entra já no bloco Noite DJ Muse. Rádio intacta durante tudo.
 - **22:38 · Julio pediu:** achar a banda Hitchcocks (de um amigo). **Muse achou:** quarteto paulistano de surf rock com estética de filme de terror B — Bob Hitchcock, Washington Santos, Nathan Borges e Alexandre Gabora; álbum *Tales of Hitchcocks* + EP em vinil 7" (Sunnyboy66/Reverb Brasil); Instagram @banda_hitchcocks, Facebook hitchcocks.hitchcocks; ativa (show no Sub Pop Fest, Estúdio Depois do Fim do Mundo).
 - **22:36 · Julio pediu:** criar esta agenda na biblioteca, anotando tudo (tarefas, pedidos em cima, agentes abertos) para termos histórico.
 - **22:35 · Muse entregou:** inventário completo de projetos e invenções (50 repos GitHub + 42 Spaces) — 22 frentes vivas, parados retomáveis (Grid Soul, Nexus, Juliette 2D…), 14 invenções listadas. Pesquisa da **Mensagem Viva: funciona e já existe** (Briar, Bridgefy, Bitchat, Meshtastic, Serval). Arquivo: `~/workspace/projetos-parados/INVENTARIO-PROJETOS-E-INVENCOES.md`.
