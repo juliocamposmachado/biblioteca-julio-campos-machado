@@ -5,6 +5,26 @@
 
 ---
 
+## 2026-12-19 (sábado)
+- **03:58 · Bocal × micro-ondas (curiosidade do Julio):** ele imaginou "pessoa fritando" embaixo da antena e perguntou. **Muse respondeu com os números:** 6,78 MHz magnético não aquece tecido (≠ 2,45 GHz do forno); campo ~3,8 µT @1m vs limite ICNIRP ~27 µT; marca-passo só reage a ~1 mT (260x acima) e o efeito é temporário/reversível; riscos reais = metal quente (FOD <100ms) e implantes a <30 cm — aviso + teste Anatel no caminho do produto.
+- **03:57 · Faixa do incidente fora da rotação (decisão do Julio):** "só tira a faixa problemática, vigia depois". "Nu Shooz - I Can't Wait (2).mp3" decodifica ok hoje (falha transitória às 02:26) — movida para `99_Quarentena_2026-12-19/` com manifesto (nada apagado). Vigia de silêncio pronto e testado, instalação aguarda o sim dele.
+- **03:52 · Selo VERSÃO 2027 removido dos vídeos (pedido do Julio):** ficava escondido atrás do botão OUVINDO. Bumper entre músicas e loop sem clipe refeitos sem o selo (crédito dele mantido), deploy confirmado ao vivo.
+- **03:45 · TV da sala v15–v17:** medidor de buffer trocado por medidor de estabilidade real (a TV não reporta buffer interno); acentos dos nomes corrigidos; Musinho ganhou o módulo TV (vigia a cada 60s, TV_OK/TV_AUSENTE/STREAM_MUDO) e já diagnosticou ao vivo. Backup 100% atualizado no GitHub.
+- **03:19 · Rádio recuperada:** silêncio das 02:26 causado por diálogo modal do Mixxx numa faixa da pasta de duplicadas (status "online" escondia −91 dB). Som real confirmado pelo Julio na sala ("Saiu o som na sala deu certo").
+- **02:26–03:19 · Incidente:** Mixxx travado em diálogo "could not be loaded" → stream mudo ~53 min. Recuperação: diálogo fechado, Mixxx reiniciado, scripts padrão de AutoDJ/ON AIR.
+- **01:52–02:06 · ChatGPT do Julio investigado:** "Desembargador" é configuração de escrita dele para livros jurídicos (ele esclareceu); divergências de perfil sinalizadas; texto de correção montado para ele colar (ele adiou: "DEPOIS EU FAÇO ISSO").
+- **01:48–02:10 · Concorrentes e "Onde melhoramos"** publicados nos 3 sites de produto (Bocal, Capa Piezo, Supercap) — supercap achatado já existe (CAP-XX 2023); nossa inovação é a integração.
+- **01:46 · Site Supercap Achatado** publicado com enquadramento honesto de estado da arte.
+- **01:33 · Placa Rev. B da Capa Piezo:** supercap prismático achatado 1,5F/2,7V (2,2 mm), capa ≈8,3 mm; layout do site corrigido.
+- **01:21 · Tomada Sem Fio (TV)** projetada: 127 V senoidal até 150 W; TV 50" a 1 m.
+- **01:07–01:45 · Vídeo Tesla × Bocal** publicado em todas as contas e grupos.
+- **01:05–01:08 · Transmissor final do Bocal** (Rev. A) com tamanhos reais.
+- **00:58–01:03 · Capa 3** (receptora do campo do cômodo) projetada e publicada.
+- **00:55–00:56 · Sites e vídeos dos dois projetos arquivados no Internet Archive** (prova datada).
+- **00:52–00:55 · Placa da Capa Piezo detalhada** (desenhos + hashes SHA-256; Gerbers não publicados).
+- **00:45–01:08 · Disparo do Bocal Sem Fio:** e-mails a 6 fabricantes + Prof. Bortolini (IFSC), redes e 12 grupos.
+- **00:13–00:31 · Disparo da Capa Piezo:** e-mails a 8 fabricantes, redes e 12 grupos. Pendentes dele: senha do Instagram pessoal, confirmação do YouTube no aparelho, depósito INPI (graça até 2027-12-18).
+
 ## 2026-12-18 (sexta)
 - **00:18 · Bolha-nave do Musinho (pedido do Julio):** chat removido do site; avatar oficial dentro de bolha translúcida flutuante, tipo navezinha. Animação de sprites suspensa até corrigir o avatar. Padronização de senhas: cartão da conta da rádio aguardando o Julio.
 
