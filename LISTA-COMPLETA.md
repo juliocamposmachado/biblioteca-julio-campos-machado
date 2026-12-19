@@ -1,7 +1,7 @@
 # Biblioteca Pública de Julio Cesar Campos Machado — Lista Completa
 
-Total: **1789 obras** — Box Juliette Psicose: 630 · Perfil Facebook (textos extraídos): 1086 · Biblioteca Jurídica: 37 · Blog: 16 · Obras planejadas (Grade Curricular): 19.
-Com texto integral no site: 1096 · Só com link externo: 541 · Link em recuperação: 152.
+Total: **1790 obras** — Box Juliette Psicose: 630 · Perfil Facebook (textos extraídos): 1086 · Biblioteca Jurídica: 37 · Blog: 16 · Obras planejadas (Grade Curricular): 19.
+Com texto integral no site: 1097 · Só com link externo: 541 · Link em recuperação: 152.
 Varredura do perfil (2025-03-04 a 2026-12-16, 8.000 posts): ignorados 4.954 sem legenda, 1.105 curtos (<500 caracteres), 218 compartilhamentos curtos, 410 duplicados do Box, 211 promocionais/comerciais, 16 não-ensaios. Textos publicados verbatim, só com formatação de parágrafos.
 
 ## Juliette Psicose — Livros (314)
@@ -1183,7 +1183,7 @@ Varredura do perfil (2025-03-04 a 2026-12-16, 8.000 posts): ignorados 4.954 sem 
 240. **RELATÓRIO: O MUNDO JÁ ESTÁ SABENDO** (2026-12-10 · ensaio/texto · Perfil Facebook) — [Texto integral](obras/relatorio-o-mundo-ja-esta-sabendo.html) · [Original](https://facebook.com/100002240887917/posts/pfbid025SkULruDhBPCggWzEg5735mNVycvR7hu7oxPA7xPiED8Y3oFmQD4onfdUCWCia9Ll/)
 241. **️ Tiramos os zeros. Ficou só a música. 🎵** (2026-12-14 · ensaio/texto · Perfil Facebook) — [Texto integral](obras/tiramos-os-zeros-ficou-so-a-musica.html) · [Original](https://facebook.com/reel/29604471712549198/)
 
-## Estudos Médicos & Saúde (51)
+## Estudos Médicos & Saúde (52)
 
 1. **Livro Terminado  07/03/2025 , 22:58** (2025-03-08 · ensaio/texto · Perfil Facebook) — [Texto integral](obras/livro-terminado-07-03-2025-22-58.html) · [Original](https://facebook.com/100002240887917/posts/pfbid02Htr7SuD45LLwgPfRPFJgyG772bSTm6bQVuuukAtaJ4RdZSf9NV1gK4MkXm6VRR48l/)
 2. **Descubra o BioSim Lab – Simulador de DNA, Espécies e Elementos com IA! 🧬💡 by @[100028389176453:2048:Like Look Solutions]** (2025-03-17 · ensaio/texto · Perfil Facebook) — [Texto integral](obras/descubra-o-biosim-lab-simulador-de-dna-especies-e-elementos-com-ia-by.html) · [Original](https://facebook.com/100002240887917/posts/pfbid026LQYQitcpCxACDyBtZgtu3UC89LS39BmuEBU9Tg37HjfSWCEevVv7q3EuJpF2HTVl/)
@@ -1236,6 +1236,8 @@ Varredura do perfil (2025-03-04 a 2026-12-16, 8.000 posts): ignorados 4.954 sem 
 49. ***_Entre em contato conosco pelo WhatsApp_*: *(47) 9 8812-7476** (2026-11-05 · ensaio/texto · Perfil Facebook) — [Texto integral](obras/entre-em-contato-conosco-pelo-whatsapp-47-9-8812-7476.html) · [Original](https://facebook.com/reel/2511612655994773/)
 50. **DNA GENOME EXPLORER — DESCUBRA OS SEGREDOS DO CÓDIGO DA VIDA!** (2026-11-10 · ensaio/texto · Perfil Facebook) — [Texto integral](obras/dna-genome-explorer-descubra-os-segredos-do-codigo-da-vida.html) · [Original](https://facebook.com/100002240887917/posts/pfbid02bY9QtfSD4ERNXWCrUifK5giuDzTfb4kN1XBdJZaDgw8zzsb3k9R3hHPCk2VMFhSBl/)
 51. **NOVIDADE! CONHEÇA A ENCICLOPÉDIA IDIOMÁTICA DA INTELIGÊNCIA ARTIFICIAL** (2026-11-13 · ensaio/texto · Perfil Facebook) — [Texto integral](obras/novidade-conheca-a-enciclopedia-idiomatica-da-inteligencia-artificial.html) · [Original](https://facebook.com/100002240887917/posts/pfbid0qeZtXuxXXjtk3rWFfxJxkwQCQCPPT3qDGcuDJZi4K716nF7S4aRvZ3wJz2j4r1KTl/)
+
+52. **Enciclopédia da Loucura e do Desejo Humano** (2026-12-19 · livro · Livros do Autor) — [Texto integral](obras/enciclopedia-loucura-desejo.html) · [PDF](obras/enciclopedia-loucura-desejo.pdf)
 
 ## Músicas (202)
 

@@ -30876,5 +30876,24 @@
   "destaque": true,
   "slug": "o-deus-nao-crucificado",
   "texto_completo": "obras/o-deus-nao-crucificado.html"
+ },
+ {
+  "id": "livro-enciclopedia-loucura-desejo",
+  "numero": 0,
+  "titulo": "Enciclopédia da Loucura e do Desejo Humano",
+  "sub": "Do desejo à psicose — assepsia, drogas, utopia da satisfação e os fantasmas das sombras · 42 capítulos",
+  "data": "2026-12-19",
+  "tipo": "livro",
+  "cats": [
+   "Estudos Médicos & Saúde"
+  ],
+  "link": "obras/enciclopedia-loucura-desejo.pdf",
+  "fonte": "PDF completo (218 páginas)",
+  "colecao": "Livros do Autor",
+  "subcolecao": "Estudo clínico-psiquiátrico e neurobiológico",
+  "img": "obras/capa-enciclopedia-loucura-desejo.jpg",
+  "destaque": true,
+  "slug": "enciclopedia-loucura-desejo",
+  "texto_completo": "obras/enciclopedia-loucura-desejo.html"
  }
 ]
