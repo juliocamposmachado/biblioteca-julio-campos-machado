@@ -1,7 +1,7 @@
 # Biblioteca Pública de Julio Cesar Campos Machado — Lista Completa
 
-Total: **1788 obras** — Box Juliette Psicose: 630 · Perfil Facebook (textos extraídos): 1086 · Biblioteca Jurídica: 37 · Blog: 16 · Obras planejadas (Grade Curricular): 19.
-Com texto integral no site: 1095 · Só com link externo: 541 · Link em recuperação: 152.
+Total: **1789 obras** — Box Juliette Psicose: 630 · Perfil Facebook (textos extraídos): 1086 · Biblioteca Jurídica: 37 · Blog: 16 · Obras planejadas (Grade Curricular): 19.
+Com texto integral no site: 1096 · Só com link externo: 541 · Link em recuperação: 152.
 Varredura do perfil (2025-03-04 a 2026-12-16, 8.000 posts): ignorados 4.954 sem legenda, 1.105 curtos (<500 caracteres), 218 compartilhamentos curtos, 410 duplicados do Box, 211 promocionais/comerciais, 16 não-ensaios. Textos publicados verbatim, só com formatação de parágrafos.
 
 ## Juliette Psicose — Livros (314)
@@ -724,7 +724,9 @@ Varredura do perfil (2025-03-04 a 2026-12-16, 8.000 posts): ignorados 4.954 sem 
 399. **TAF RF — áudio por instruções em enlaces de rádio** (2026-12-15 · ensaio/texto · Perfil Facebook) — [Texto integral](obras/taf-rf-audio-por-instrucoes-em-enlaces-de-radio.html) · [Original](https://facebook.com/reel/4269296583362621/)
 400. **TAF para Celulares — áudio por instruções nas redes móveis** (2026-12-15 · ensaio/texto · Perfil Facebook) — [Texto integral](obras/taf-para-celulares-audio-por-instrucoes-nas-redes-moveis.html) · [Original](https://facebook.com/reel/1020957290534675/)
 
-## Católico & Espiritual (210)
+## Católico & Espiritual (211)
+**O Deus Não Crucificado** (2026-12-19 · livro · Livros do Autor · Série Deus Descrucificado) — [Texto integral](obras/o-deus-nao-crucificado.html) · [PDF completo](obras/o-deus-nao-crucificado.pdf)
+
 
 1. **NOVO LANÇAMENTO 🔥** (2025-03-09 · ensaio/texto · Perfil Facebook) — [Texto integral](obras/novo-lancamento.html) · [Original](https://facebook.com/100002240887917/posts/pfbid02H4RwCLTcGUZ76LeDgFQV4Umm3RrGakhEPqZeN1kmV463tSdms5wyUSwvH3N4LWZl/)
 2. **RockAlternativo #Paz #Reflexão** (2025-03-10 · ensaio/texto · Perfil Facebook) — [Texto integral](obras/rockalternativo-paz-reflexao.html) · [Original](https://facebook.com/100002240887917/posts/pfbid0kqyMZfzMRKibE7NxHaCoNjDyWNeamqxwYYw3xtixMYnELAy9oLYGvUXFNNFv6yW8l/)

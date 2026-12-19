@@ -30857,5 +30857,24 @@
   "fonte": "Grade Curricular",
   "colecao": "Obras Planejadas",
   "planejada": true
+ },
+ {
+  "id": "livro-deus-nao-crucificado",
+  "numero": 0,
+  "titulo": "O Deus Não Crucificado",
+  "sub": "A Bíblia relida sem medo — de Gênesis a Apocalipse · 66 capítulos",
+  "data": "2026-12-19",
+  "tipo": "livro",
+  "cats": [
+   "Católico & Espiritual"
+  ],
+  "link": "obras/o-deus-nao-crucificado.pdf",
+  "fonte": "PDF completo (417 páginas)",
+  "colecao": "Livros do Autor",
+  "subcolecao": "Série Deus Descrucificado",
+  "img": "obras/capa-o-deus-nao-crucificado.jpg",
+  "destaque": true,
+  "slug": "o-deus-nao-crucificado",
+  "texto_completo": "obras/o-deus-nao-crucificado.html"
  }
 ]

@@ -84,6 +84,7 @@ function card(o){
   if(o.planejada)btns.push(`<a class="btn full" href="${esc(o.link)}">Ver a Grade Curricular</a>`);
   if(!btns.length)btns.push('<span class="nolink">Link em recuperação — obra catalogada, endereço original sendo localizado.</span>');
   return `<article class="card${o.destaque?' feat':''}">
+  ${o.img&&o.img.includes('.')?`<img src="${esc(o.img)}" alt="Capa de ${esc(o.titulo)}" style="width:100%;max-height:320px;object-fit:cover;border-radius:8px;margin-bottom:10px">`:''}
   <div class="num">${o.colecao==='Box Juliette Psicose'?`Obra nº ${o.numero} do Box`:esc(o.colecao)}${o.subcolecao?' · '+esc(o.subcolecao):''}${o.destaque?' · ★ destaque':''}</div>
   <h3>${esc(o.titulo)}</h3>
   ${o.sub?`<div class="subt">${esc(o.sub)}</div>`:''}
@@ -111,7 +112,7 @@ function render(){
       html+=`<h2 class="sec">${c} <span style="font-size:15px;color:var(--mut)">(${uniq.length})</span></h2><p class="secdesc">${DESC[c]||''}</p><div class="grid">${uniq.map(card).join('')}</div>`;
       if(c==='Católico & Espiritual'){
         const dd=uniq.filter(o=>o.subcolecao==='Série Deus Descrucificado').sort((a,b)=>(a.data||'').localeCompare(b.data||''));
-        if(dd.length)html+=`<h2 class="sec">Série Deus Descrucificado <span style="font-size:15px;color:var(--mut)">(${dd.length} livros bíblicos)</span></h2><p class="secdesc">A Bíblia relida pelo Deus Descrucificado: cada livro, um ensaio — de Números a Ezequiel, em ordem.</p><div class="grid">${dd.map(card).join('')}</div>`;
+        if(dd.length)html+=`<h2 class="sec">Série Deus Descrucificado <span style="font-size:15px;color:var(--mut)">(${dd.length} livros bíblicos)</span></h2><p class="secdesc">A Bíblia relida pelo Deus Descrucificado: cada livro, um ensaio — e agora o livro completo <b>O Deus Não Crucificado</b>, de Gênesis a Apocalipse, 66 capítulos.</p><div class="grid">${dd.map(card).join('')}</div>`;
       }
       if(c==='Jurídico & Cidadania'){
         const pl=OBRAS.filter(o=>o.planejada);
@@ -132,7 +133,7 @@ fetch('obras.json').then(r=>r.json()).then(d=>{
   const comLink=d.filter(o=>o.link).length;
   document.getElementById('stats').innerHTML=
    `<div class="stat"><b>${d.length}</b><span>obras catalogadas</span></div>
-    <div class="stat"><b>${d.filter(o=>o.tipo==='livro').length}</b><span>livros Juliette</span></div>
+    <div class="stat"><b>${d.filter(o=>o.tipo==='livro'&&o.cats.includes('Juliette Psicose — Livros')).length}</b><span>livros Juliette</span></div>
     <div class="stat"><b>${d.filter(o=>o.cats.includes('Rosacruz & Cósmico')).length}</b><span>Rosacruz & cósmico</span></div>
     <div class="stat"><b>${d.filter(o=>o.cats.includes('Jurídico & Cidadania')).length}</b><span>jurídico & cidadania</span></div>
     <div class="stat"><b>${comLink}</b><span>com link de leitura</span></div>
