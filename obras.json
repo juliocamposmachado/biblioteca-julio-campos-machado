@@ -1,5 +1,37 @@
 [
  {
+  "id": "livro-2326",
+  "numero": "",
+  "titulo": "23:26 — O Segundo que Parou",
+  "sub": "O segundo em que a tela parou e a percepção apareceu",
+  "data": "2026-12-20",
+  "tipo": "livro",
+  "cats": [
+   "Livros novos"
+  ],
+  "link": "https://juliocamposmachado.github.io/livro-2326/",
+  "fonte": "GitHub Pages",
+  "colecao": "",
+  "img": "",
+  "destaque": true
+ },
+ {
+  "id": "livro-cognicao-induzida",
+  "numero": "",
+  "titulo": "Cognição Induzida e Espera Engatilhada — Redes Sociais Rumo ao Século 30",
+  "sub": "Como as telas induzem a percepção e prendem a espera",
+  "data": "2026-12-20",
+  "tipo": "livro",
+  "cats": [
+   "Livros novos"
+  ],
+  "link": "https://juliocamposmachado.github.io/cognicao-induzida/",
+  "fonte": "GitHub Pages",
+  "colecao": "",
+  "img": "",
+  "destaque": true
+ },
+ {
   "id": "box-1",
   "numero": 1,
   "titulo": "Juliette Psicose Mão de Martelo",
